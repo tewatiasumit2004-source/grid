@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Portfolio</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            color: white;
+        }
+        .box {
+            background-color: #0b1f34;
+            padding: 20px;
+            border: 1px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        .logo { font-size: 26px; font-weight: bold; }
+        .menu { background: #d64242; }
+        .menu ul { list-style: none; display: flex; gap: 25px; padding: 0; }
+        .menu ul li a { text-decoration: none; color: white; font-size: 18px; font-weight: bold; }
+        .hero {
+            grid-column: 1/4;
+            height: 330px;
+            background-image: url("https://images.unsplash.com/photo-1526378722444-4b2e6b867c13");
+            background-size: cover;
+            background-position: center;
+            text-shadow: 1px 1px 4px black;
+        }
+        .hero h1 { font-size: 40px; }
+        .about, .skills, .projects, .education, .experience, .contact {
+            padding: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .grid { grid-template-columns: 1fr 1fr; }
+            .hero { grid-column: 1/3; }
+            .about, .skills, .projects, .education, .experience, .contact { grid-column: 1/3; }
+        }
+        @media (max-width: 500px) {
+            .grid { grid-template-columns: 1fr; }
+            .hero, .about, .skills, .projects, .education, .experience, .contact { grid-column: 1/2; }
+            .menu ul { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+
+        <div class="box logo">Sumit Portfolio</div>
+        <div class="box menu">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="box hero">
+            <h1>Sumit – Aspiring Data Analyst</h1>
+            <p>Python • SQL • Machine Learning • Data Visualization</p>
+        </div>
+
+        <div class="box about" id="about">
+            <h2>Professional Summary</h2>
+            <p>Aspiring Data Analyst skilled in Python, SQL, statistics, machine learning, and data visualization. Strong expertise in data cleaning, EDA, predictive modeling, and dashboard creation.</p>
+        </div>
+
+        <div class="box skills" id="skills">
+            <h2>Technical Skills</h2>
+            <p><b>Languages:</b> Python, SQL, C, C++</p>
+            <p><b>Tools/Libraries:</b> NumPy, Pandas, Matplotlib, Seaborn, Scikit‑learn</p>
+            <p><b>Software:</b> Excel, Tableau, Power BI, Jupyter Notebook</p>
+            <p><b>Core Skills:</b> Statistics, Probability, Data Analytics</p>
+        </div>
+
+        <div class="box education">
+            <h2>Education</h2>
+            <p><b>MCA</b> – KR Mangalam University (2025–2027)</p>
+            <p><b>BCA</b> – MDU Rohtak (70%)</p>
+            <p><b>SSC</b> – 94.2%</p>
+            <p><b>HSC</b> – 79.4%</p>
+        </div>
+
+        <div class="box experience">
+            <h2>Professional Experience</h2>
+            <p><b>Data Science Trainee – DUCAT</b></p>
+            <ul>
+                <li>Extracted insights using NumPy, Pandas</li>
+                <li>Built ML models (Regression, Classification, Clustering)</li>
+                <li>Created dashboards using Matplotlib & Seaborn</li>
+            </ul>
+        </div>
+
+        <div class="box projects" id="projects">
+            <h2>Projects</h2>
+            <p><b>911 Calls Data Analysis</b> – Full EDA & visualization</p>
+            <p><b>Titanic Classification</b> – Survival prediction ML model</p>
+        </div>
+
+        <div class="box contact" id="contact">
+            <h2>Contact</h2>
+            <p>Email: tewatiasumit2004@gmail.com</p>
+            <p>Phone: +91‑8708112256</p>
+            <p>GitHub: github.com/tewatiasumit2004</p>
+        </div>
+
+    </div>
+</body>
+</html>
